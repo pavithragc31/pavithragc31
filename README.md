@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <i>Turning Curiosity into Code and Ideas into Meaningful Solutions.</i>
+  <i>A curious mind, a passion for learning, and a constant desire to grow.</i>
 </p>
 
 ---
@@ -164,7 +164,7 @@ I enjoy exploring emerging technologies and developing practical solutions acros
 
 <p align="center">
   <b>✨ Dream It. Believe It. Achieve It. ✨
-          </b>
+        Learning from every experience, growing through every challenge, and moving closer to my goals  </b>
 </p>
 
 <p align="center">
