@@ -149,19 +149,6 @@ I enjoy exploring emerging technologies and developing practical solutions acros
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -176,7 +163,8 @@ I enjoy exploring emerging technologies and developing practical solutions acros
 ---
 
 <p align="center">
-  <b>✨ Dream It. Believe It. Achieve It. ✨</b>
+  <b>✨ Dream It. Believe It. Achieve It. ✨
+          </b>
 </p>
 
 <p align="center">
