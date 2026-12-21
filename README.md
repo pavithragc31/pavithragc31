@@ -144,7 +144,7 @@ I enjoy exploring emerging technologies and developing practical solutions acros
 ## 🐍 My GitHub Contribution Journey
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+  <img src="https://raw.githubusercontent.com/pavithragc31/pavithragc31/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
 </p>
 
 <p align="center">
