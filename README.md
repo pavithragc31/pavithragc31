@@ -20,9 +20,8 @@ I enjoy exploring emerging technologies and developing practical solutions acros
 
 - 🎓 Computer Science and Engineering student at PES University.
 - 🔐 Cybersecurity Intern at the Centre for Cyber and Network Security (CCNCS), PES University.
-- 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI.
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Cybersecurity .
 - 💻 Working with Python, C, JavaScript and modern web technologies.
-- 🔒 Interested in Applied Cryptography, Attribute-Based Encryption and Access Control.
 - 🌐 Exploring backend development, system design and computer networking.
 - 🚀 Building technology-driven projects that address real-world problems.
 - 📚 Continuously learning, experimenting and improving my technical skills.
@@ -100,16 +99,6 @@ I enjoy exploring emerging technologies and developing practical solutions acros
 - Analyzes emails, SMS, WhatsApp messages and URLs for phishing and scam attempts.
 - Extracts indicators and generates risk-scored reports.
 
-### 🌐 5. Simple QoS Priority Controller
-
-- Developed an SDN-based controller for network traffic prioritization.
-- Implemented bandwidth allocation and dynamic flow control across network nodes.
-
-### 🎮 6. UDP Real-Time Multiplayer Networking Engine
-
-- Developed a low-latency networking engine using UDP.
-- Supports real-time game-state synchronization across multiple clients.
-
 ---
 
 ## 💼 Internship Experience
@@ -120,21 +109,6 @@ I enjoy exploring emerging technologies and developing practical solutions acros
 - Applied Attribute-Based Encryption and access-control concepts for secure data sharing.
 - Gained hands-on experience in network security, threat analysis and secure system design.
 - Used Git and GitHub for version control and collaboration.
-
----
-
-## 🏆 Hackathons
-
-- **Adobe Hackathon:** Built and presented a working team-based solution under time constraints.
-- **Digital Twin & XR Hackathon:** Prototyped a solution combining Digital Twin technology and Extended Reality (XR).
-
----
-
-## 📜 Certifications
-
-- TCS iON – Yuva AI Program
-- Nexus AWS Cloud Champ – PES University
-- Threat Modeling – Cisco Networking Academy
 
 ---
 
