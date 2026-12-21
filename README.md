@@ -1,16 +1,16 @@
 
-<h1 align="center">Hi 👋, I'm Pavithra G C</h1>
+<h1 align="center">👋 Hi, I'm Pavithra G C</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=32&pause=1500&color=00D9FF&center=true&vCenter=true&width=850&height=70&lines=WELCOME+TO+MY+GITHUB+PROFILE!" />
+</p>
 
 <h3 align="center">
-Computer Science & Engineering Student | PES University
+  Computer Science & Engineering | PES University
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+Into+Technology;Exploring+AI+%26+Machine+Learning;Software+Development+%26+Cybersecurity;Learning+%7C+Building+%7C+Innovating" />
-</p>
-
-<p align="center">
-  <i>Turning curiosity into code and ideas into meaningful solutions.</i>
+  Turning Curiosity into Code and Ideas into Innovation ✨
 </p>
 
 ---
