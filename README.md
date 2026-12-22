@@ -141,11 +141,6 @@ I enjoy exploring emerging technologies and developing practical solutions acros
         Learning from every experience, growing through every challenge, and moving closer to my goals  </b>
 </p>
 
-## 🐍 My GitHub Contribution Journey
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/pavithragc31/pavithragc31/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
-</p>
 
 <p align="center">
   Thanks for visiting my profile! Feel free to explore my repositories and projects.
