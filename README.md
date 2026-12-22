@@ -136,6 +136,19 @@ I enjoy exploring emerging technologies and developing practical solutions acros
 
 ---
 
+## 👾 My GitHub Contribution Journey
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/pavithragc31/pavithragc31/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/pavithragc31/pavithragc31/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man contribution graph"
+      src="https://raw.githubusercontent.com/pavithragc31/pavithragc31/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
 <p align="center">
   <b>✨ Dream It. Believe It. Achieve It. ✨
         Learning from every experience, growing through every challenge, and moving closer to my goals  </b>
