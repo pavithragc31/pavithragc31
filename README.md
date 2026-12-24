@@ -14,7 +14,7 @@
 
 ## 💫 About Me
 
-I'm **Pavithra G C**, a Computer Science and Engineering student currently pursuing my **6th Semester at PES University, Bengaluru**.
+I'm **Pavithra G C**, a Computer Science and Engineering student currently pursuing my **Btech at PES University, Bengaluru**.
 
 I enjoy exploring emerging technologies and developing practical solutions across Software Development, Artificial Intelligence, Machine Learning, and Cybersecurity.
 
