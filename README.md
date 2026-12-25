@@ -151,7 +151,7 @@ I enjoy exploring emerging technologies and developing practical solutions acros
 
 <p align="center">
   <b>✨ Dream It. Believe It. Achieve It. ✨
-        Learning from every experience, growing through every challenge, and moving closer to my goals  </b>
+         </b>
 </p>
 
 
